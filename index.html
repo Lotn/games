@@ -30,10 +30,14 @@ main{flex:1;display:flex;gap:4px;min-height:0}
 .go svg{width:15px;height:17px;fill:currentColor}
 .game:active .go{transform:translateY(3px)}
 .wolf{--bar:#17351f;--btn:#d6452f;--ink:#fff;--edge:#120d09;--pos:50% 0}
-.sea{--bar:#1c1a3c;--btn:#f7dce6;--ink:#3a1730;--edge:#0c0b20;--pos:50% 12%}
-.logo{position:absolute;left:50%;top:4.5%;transform:translateX(-50%);font:500 min(16.5cqh,21cqw)/1.1 Disp,"PMingLiU",serif;color:#fffdf4;text-shadow:0 0 .05em #0a0d20,0 0 .2em #0a0d20aa,0 0 .45em #ffd98a99;white-space:nowrap}
+.sea{--bar:#1c1a3c;--btn:#f7dce6;--ink:#3a1730;--edge:#0c0b20;--pos:57% 50%}
+.logo{position:absolute;left:4%;top:3.5%;font:500 min(15.5cqh,17.5cqw)/1.05 Disp,"PMingLiU",serif;color:#fffdf4;text-shadow:0 0 .05em #0a0d20,0 0 .2em #0a0d20aa,0 0 .3em #0a0d20cc,0 0 .5em #ffd98a80;white-space:nowrap}
 .logo span{display:block;letter-spacing:.22em}
 .logo span+span{font-size:.467em;letter-spacing:.38em;margin:.14em 0 0 2.23em}
+@container (min-aspect-ratio:14/10){
+  .art .logo{display:flex;align-items:baseline;top:3%;font-size:16.5cqh}
+  .art .logo span+span{font-size:.56em;letter-spacing:.2em;margin:0 0 0 .3em}
+}
 .game:focus-visible{outline:4px solid #ffe27a;outline-offset:-4px;z-index:1}
 footer{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:2px 20px;padding:9px 24px calc(9px + env(safe-area-inset-bottom));color:#aeb6b8;font-size:13px}
 footer a{color:inherit;padding:4px 0}
@@ -45,14 +49,13 @@ footer a{color:inherit;padding:4px 0}
   main{flex-direction:column}
   .bar{padding:12px 16px}.bar b{font-size:17px}.bar span{font-size:14px}
   .go{min-height:46px;padding:0 18px;font-size:17px}
-  .sea{--pos:50% 8%}
-  .logo{font-size:min(24cqh,21cqw)}
+  .logo{font-size:min(20cqh,17cqw)}
   footer{padding-inline:16px}
 }
 @media (max-height:520px) and (orientation:landscape){
   .art{min-height:180px}.bar{padding:10px 14px;gap:10px}.bar b{font-size:16px}.bar span{display:none}
   .go{min-height:44px;padding:0 16px;font-size:16px}
-  .logo{left:auto;right:3%;top:5%;transform:none;font-size:24cqh}
+  .logo{top:4%;font-size:min(20cqh,13cqw)}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
@@ -65,7 +68,7 @@ footer a{color:inherit;padding:4px 0}
     <div class="bar"><p><b>農場防守</b><span>守住羊圈，撐過五個夜晚</span></p><i class="go"><svg viewBox="0 0 15 17" aria-hidden="true"><path d="M1 1.6v13.8c0 .8.8 1.2 1.5.8l11.6-6.9c.6-.4.6-1.2 0-1.6L2.500.8C1.800.4 1 .8 1 1.600z"/></svg>開始</i></div>
   </a>
   <a class="game sea" href="shuhai/">
-    <div class="art"><img class="bg" src="home/shuhai.webp" width="1024" height="1536" alt=""><div class="logo" role="img" aria-label="樹海一夜花"><span>樹海</span><span>一夜花</span></div></div>
+    <div class="art"><img class="bg" src="home/shuhai-cover.webp" width="1600" height="900" alt=""><div class="logo" role="img" aria-label="樹海一夜花"><span>樹海</span><span>一夜花</span></div></div>
     <div class="bar"><p><b>彈幕射擊</b><span>閃過滿天花瓣，走進樹海深處</span></p><i class="go"><svg viewBox="0 0 15 17" aria-hidden="true"><path d="M1 1.6v13.8c0 .8.8 1.2 1.5.8l11.6-6.9c.6-.4.6-1.2 0-1.6L2.500.8C1.800.4 1 .8 1 1.600z"/></svg>開始</i></div>
   </a>
 </main>
