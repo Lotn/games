@@ -1,0 +1,414 @@
+{
+ "frames": {
+  "bell": {
+   "frame": {
+    "x": 431,
+    "y": 168,
+    "w": 158,
+    "h": 154
+   },
+   "rotated": false,
+   "trimmed": true,
+   "spriteSourceSize": {
+    "x": 1,
+    "y": 0,
+    "w": 158,
+    "h": 154
+   },
+   "sourceSize": {
+    "w": 160,
+    "h": 158
+   }
+  },
+  "bell-body": {
+   "frame": {
+    "x": 566,
+    "y": 488,
+    "w": 75,
+    "h": 90
+   },
+   "rotated": false,
+   "trimmed": true,
+   "spriteSourceSize": {
+    "x": 43,
+    "y": 45,
+    "w": 75,
+    "h": 90
+   },
+   "sourceSize": {
+    "w": 160,
+    "h": 158
+   }
+  },
+  "bell-ring": {
+   "frame": {
+    "x": 431,
+    "y": 4,
+    "w": 160,
+    "h": 158
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 160,
+    "h": 158
+   },
+   "sourceSize": {
+    "w": 160,
+    "h": 158
+   }
+  },
+  "bell-stand": {
+   "frame": {
+    "x": 431,
+    "y": 328,
+    "w": 158,
+    "h": 154
+   },
+   "rotated": false,
+   "trimmed": true,
+   "spriteSourceSize": {
+    "x": 1,
+    "y": 0,
+    "w": 158,
+    "h": 154
+   },
+   "sourceSize": {
+    "w": 160,
+    "h": 158
+   }
+  },
+  "fence-h-1": {
+   "frame": {
+    "x": 651,
+    "y": 4,
+    "w": 140,
+    "h": 51
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 140,
+    "h": 51
+   },
+   "sourceSize": {
+    "w": 140,
+    "h": 51
+   }
+  },
+  "fence-h-2": {
+   "frame": {
+    "x": 651,
+    "y": 61,
+    "w": 140,
+    "h": 51
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 140,
+    "h": 51
+   },
+   "sourceSize": {
+    "w": 140,
+    "h": 51
+   }
+  },
+  "fence-h-3": {
+   "frame": {
+    "x": 651,
+    "y": 118,
+    "w": 140,
+    "h": 50
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 140,
+    "h": 50
+   },
+   "sourceSize": {
+    "w": 140,
+    "h": 50
+   }
+  },
+  "fence-h-4": {
+   "frame": {
+    "x": 651,
+    "y": 174,
+    "w": 140,
+    "h": 49
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 140,
+    "h": 49
+   },
+   "sourceSize": {
+    "w": 140,
+    "h": 49
+   }
+  },
+  "fence-v-1": {
+   "frame": {
+    "x": 431,
+    "y": 488,
+    "w": 62,
+    "h": 140
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 62,
+    "h": 140
+   },
+   "sourceSize": {
+    "w": 62,
+    "h": 140
+   }
+  },
+  "fence-v-2": {
+   "frame": {
+    "x": 499,
+    "y": 488,
+    "w": 61,
+    "h": 140
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 61,
+    "h": 140
+   },
+   "sourceSize": {
+    "w": 61,
+    "h": 140
+   }
+  },
+  "fence-v-3": {
+   "frame": {
+    "x": 431,
+    "y": 634,
+    "w": 62,
+    "h": 140
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 62,
+    "h": 140
+   },
+   "sourceSize": {
+    "w": 62,
+    "h": 140
+   }
+  },
+  "fence-v-4": {
+   "frame": {
+    "x": 499,
+    "y": 634,
+    "w": 61,
+    "h": 140
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 61,
+    "h": 140
+   },
+   "sourceSize": {
+    "w": 61,
+    "h": 140
+   }
+  },
+  "gate-h": {
+   "frame": {
+    "x": 651,
+    "y": 283,
+    "w": 140,
+    "h": 40
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 140,
+    "h": 40
+   },
+   "sourceSize": {
+    "w": 140,
+    "h": 40
+   }
+  },
+  "gate-h-2": {
+   "frame": {
+    "x": 647,
+    "y": 329,
+    "w": 140,
+    "h": 40
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 140,
+    "h": 40
+   },
+   "sourceSize": {
+    "w": 140,
+    "h": 40
+   }
+  },
+  "gate-v": {
+   "frame": {
+    "x": 597,
+    "y": 4,
+    "w": 48,
+    "h": 140
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 48,
+    "h": 140
+   },
+   "sourceSize": {
+    "w": 48,
+    "h": 140
+   }
+  },
+  "gate-v-2": {
+   "frame": {
+    "x": 597,
+    "y": 150,
+    "w": 48,
+    "h": 140
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 48,
+    "h": 140
+   },
+   "sourceSize": {
+    "w": 48,
+    "h": 140
+   }
+  },
+  "house-day": {
+   "frame": {
+    "x": 4,
+    "y": 4,
+    "w": 421,
+    "h": 401
+   },
+   "rotated": false,
+   "trimmed": true,
+   "spriteSourceSize": {
+    "x": 2,
+    "y": 2,
+    "w": 421,
+    "h": 401
+   },
+   "sourceSize": {
+    "w": 425,
+    "h": 405
+   }
+  },
+  "house-night": {
+   "frame": {
+    "x": 4,
+    "y": 411,
+    "w": 421,
+    "h": 400
+   },
+   "rotated": false,
+   "trimmed": true,
+   "spriteSourceSize": {
+    "x": 2,
+    "y": 3,
+    "w": 421,
+    "h": 400
+   },
+   "sourceSize": {
+    "w": 425,
+    "h": 405
+   }
+  },
+  "post-stone": {
+   "frame": {
+    "x": 651,
+    "y": 229,
+    "w": 46,
+    "h": 48
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 46,
+    "h": 48
+   },
+   "sourceSize": {
+    "w": 46,
+    "h": 48
+   }
+  },
+  "post-wood": {
+   "frame": {
+    "x": 703,
+    "y": 229,
+    "w": 44,
+    "h": 48
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 44,
+    "h": 48
+   },
+   "sourceSize": {
+    "w": 44,
+    "h": 48
+   }
+  }
+ },
+ "meta": {
+  "app": "wolf-night art-pipeline",
+  "image": "world.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 795,
+   "h": 815
+  },
+  "scale": "1"
+ }
+}

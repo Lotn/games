@@ -1,0 +1,774 @@
+{
+ "frames": {
+  "alpha-body": {
+   "frame": {
+    "x": 4,
+    "y": 4,
+    "w": 168,
+    "h": 96
+   },
+   "rotated": false,
+   "trimmed": true,
+   "spriteSourceSize": {
+    "x": 2,
+    "y": 2,
+    "w": 168,
+    "h": 96
+   },
+   "sourceSize": {
+    "w": 172,
+    "h": 100
+   }
+  },
+  "alpha-ear": {
+   "frame": {
+    "x": 344,
+    "y": 196,
+    "w": 81,
+    "h": 85
+   },
+   "rotated": false,
+   "trimmed": true,
+   "spriteSourceSize": {
+    "x": 2,
+    "y": 2,
+    "w": 81,
+    "h": 85
+   },
+   "sourceSize": {
+    "w": 85,
+    "h": 89
+   }
+  },
+  "alpha-head": {
+   "frame": {
+    "x": 201,
+    "y": 105,
+    "w": 113,
+    "h": 92
+   },
+   "rotated": false,
+   "trimmed": true,
+   "spriteSourceSize": {
+    "x": 2,
+    "y": 2,
+    "w": 113,
+    "h": 92
+   },
+   "sourceSize": {
+    "w": 117,
+    "h": 96
+   }
+  },
+  "alpha-leg-back": {
+   "frame": {
+    "x": 513,
+    "y": 342,
+    "w": 95,
+    "h": 58
+   },
+   "rotated": false,
+   "trimmed": true,
+   "spriteSourceSize": {
+    "x": 2,
+    "y": 2,
+    "w": 95,
+    "h": 58
+   },
+   "sourceSize": {
+    "w": 99,
+    "h": 62
+   }
+  },
+  "alpha-leg-front": {
+   "frame": {
+    "x": 568,
+    "y": 406,
+    "w": 86,
+    "h": 48
+   },
+   "rotated": false,
+   "trimmed": true,
+   "spriteSourceSize": {
+    "x": 2,
+    "y": 2,
+    "w": 86,
+    "h": 48
+   },
+   "sourceSize": {
+    "w": 90,
+    "h": 52
+   }
+  },
+  "alpha-tail": {
+   "frame": {
+    "x": 4,
+    "y": 406,
+    "w": 160,
+    "h": 84
+   },
+   "rotated": false,
+   "trimmed": true,
+   "spriteSourceSize": {
+    "x": 2,
+    "y": 2,
+    "w": 160,
+    "h": 84
+   },
+   "sourceSize": {
+    "w": 164,
+    "h": 88
+   }
+  },
+  "body": {
+   "frame": {
+    "x": 404,
+    "y": 4,
+    "w": 104,
+    "h": 86
+   },
+   "rotated": false,
+   "trimmed": true,
+   "spriteSourceSize": {
+    "x": 2,
+    "y": 2,
+    "w": 104,
+    "h": 86
+   },
+   "sourceSize": {
+    "w": 108,
+    "h": 90
+   }
+  },
+  "dog-body": {
+   "frame": {
+    "x": 388,
+    "y": 287,
+    "w": 119,
+    "h": 79
+   },
+   "rotated": false,
+   "trimmed": true,
+   "spriteSourceSize": {
+    "x": 2,
+    "y": 2,
+    "w": 119,
+    "h": 79
+   },
+   "sourceSize": {
+    "w": 123,
+    "h": 83
+   }
+  },
+  "dog-collar": {
+   "frame": {
+    "x": 4,
+    "y": 106,
+    "w": 43,
+    "h": 96
+   },
+   "rotated": false,
+   "trimmed": true,
+   "spriteSourceSize": {
+    "x": 2,
+    "y": 2,
+    "w": 43,
+    "h": 96
+   },
+   "sourceSize": {
+    "w": 47,
+    "h": 100
+   }
+  },
+  "dog-collar-studs": {
+   "frame": {
+    "x": 53,
+    "y": 106,
+    "w": 43,
+    "h": 96
+   },
+   "rotated": false,
+   "trimmed": true,
+   "spriteSourceSize": {
+    "x": 2,
+    "y": 2,
+    "w": 43,
+    "h": 96
+   },
+   "sourceSize": {
+    "w": 47,
+    "h": 100
+   }
+  },
+  "dog-head": {
+   "frame": {
+    "x": 102,
+    "y": 106,
+    "w": 93,
+    "h": 94
+   },
+   "rotated": false,
+   "trimmed": true,
+   "spriteSourceSize": {
+    "x": 2,
+    "y": 2,
+    "w": 93,
+    "h": 94
+   },
+   "sourceSize": {
+    "w": 97,
+    "h": 98
+   }
+  },
+  "dog-leg-back": {
+   "frame": {
+    "x": 388,
+    "y": 406,
+    "w": 84,
+    "h": 52
+   },
+   "rotated": false,
+   "trimmed": true,
+   "spriteSourceSize": {
+    "x": 2,
+    "y": 2,
+    "w": 84,
+    "h": 52
+   },
+   "sourceSize": {
+    "w": 88,
+    "h": 56
+   }
+  },
+  "dog-leg-front": {
+   "frame": {
+    "x": 568,
+    "y": 460,
+    "w": 77,
+    "h": 44
+   },
+   "rotated": false,
+   "trimmed": true,
+   "spriteSourceSize": {
+    "x": 2,
+    "y": 2,
+    "w": 77,
+    "h": 44
+   },
+   "sourceSize": {
+    "w": 81,
+    "h": 48
+   }
+  },
+  "dog-tail": {
+   "frame": {
+    "x": 513,
+    "y": 270,
+    "w": 112,
+    "h": 66
+   },
+   "rotated": false,
+   "trimmed": true,
+   "spriteSourceSize": {
+    "x": 2,
+    "y": 2,
+    "w": 112,
+    "h": 66
+   },
+   "sourceSize": {
+    "w": 116,
+    "h": 70
+   }
+  },
+  "dog-vest": {
+   "frame": {
+    "x": 277,
+    "y": 402,
+    "w": 105,
+    "h": 80
+   },
+   "rotated": false,
+   "trimmed": true,
+   "spriteSourceSize": {
+    "x": 2,
+    "y": 2,
+    "w": 105,
+    "h": 80
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 84
+   }
+  },
+  "flame": {
+   "frame": {
+    "x": 178,
+    "y": 4,
+    "w": 84,
+    "h": 95
+   },
+   "rotated": false,
+   "trimmed": true,
+   "spriteSourceSize": {
+    "x": 2,
+    "y": 2,
+    "w": 84,
+    "h": 95
+   },
+   "sourceSize": {
+    "w": 88,
+    "h": 99
+   }
+  },
+  "foot": {
+   "frame": {
+    "x": 508,
+    "y": 196,
+    "w": 93,
+    "h": 68
+   },
+   "rotated": false,
+   "trimmed": true,
+   "spriteSourceSize": {
+    "x": 2,
+    "y": 2,
+    "w": 93,
+    "h": 68
+   },
+   "sourceSize": {
+    "w": 97,
+    "h": 72
+   }
+  },
+  "fork": {
+   "frame": {
+    "x": 4,
+    "y": 496,
+    "w": 159,
+    "h": 74
+   },
+   "rotated": false,
+   "trimmed": true,
+   "spriteSourceSize": {
+    "x": 2,
+    "y": 2,
+    "w": 159,
+    "h": 74
+   },
+   "sourceSize": {
+    "w": 163,
+    "h": 78
+   }
+  },
+  "fork-iron": {
+   "frame": {
+    "x": 169,
+    "y": 496,
+    "w": 175,
+    "h": 74
+   },
+   "rotated": false,
+   "trimmed": true,
+   "spriteSourceSize": {
+    "x": 2,
+    "y": 2,
+    "w": 175,
+    "h": 74
+   },
+   "sourceSize": {
+    "w": 179,
+    "h": 78
+   }
+  },
+  "hammer": {
+   "frame": {
+    "x": 350,
+    "y": 488,
+    "w": 149,
+    "h": 74
+   },
+   "rotated": false,
+   "trimmed": true,
+   "spriteSourceSize": {
+    "x": 2,
+    "y": 2,
+    "w": 149,
+    "h": 74
+   },
+   "sourceSize": {
+    "w": 153,
+    "h": 78
+   }
+  },
+  "hammer-gold": {
+   "frame": {
+    "x": 357,
+    "y": 104,
+    "w": 150,
+    "h": 86
+   },
+   "rotated": false,
+   "trimmed": true,
+   "spriteSourceSize": {
+    "x": 2,
+    "y": 2,
+    "w": 150,
+    "h": 86
+   },
+   "sourceSize": {
+    "w": 154,
+    "h": 90
+   }
+  },
+  "hand": {
+   "frame": {
+    "x": 513,
+    "y": 96,
+    "w": 75,
+    "h": 68
+   },
+   "rotated": false,
+   "trimmed": true,
+   "spriteSourceSize": {
+    "x": 2,
+    "y": 2,
+    "w": 75,
+    "h": 68
+   },
+   "sourceSize": {
+    "w": 79,
+    "h": 72
+   }
+  },
+  "hat": {
+   "frame": {
+    "x": 4,
+    "y": 208,
+    "w": 100,
+    "h": 94
+   },
+   "rotated": false,
+   "trimmed": true,
+   "spriteSourceSize": {
+    "x": 2,
+    "y": 2,
+    "w": 100,
+    "h": 94
+   },
+   "sourceSize": {
+    "w": 104,
+    "h": 98
+   }
+  },
+  "sheep-body": {
+   "frame": {
+    "x": 110,
+    "y": 206,
+    "w": 130,
+    "h": 94
+   },
+   "rotated": false,
+   "trimmed": true,
+   "spriteSourceSize": {
+    "x": 2,
+    "y": 2,
+    "w": 130,
+    "h": 94
+   },
+   "sourceSize": {
+    "w": 134,
+    "h": 98
+   }
+  },
+  "sheep-head": {
+   "frame": {
+    "x": 246,
+    "y": 203,
+    "w": 92,
+    "h": 92
+   },
+   "rotated": false,
+   "trimmed": true,
+   "spriteSourceSize": {
+    "x": 2,
+    "y": 2,
+    "w": 92,
+    "h": 92
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 96
+   }
+  },
+  "sheep-leg": {
+   "frame": {
+    "x": 320,
+    "y": 576,
+    "w": 68,
+    "h": 46
+   },
+   "rotated": false,
+   "trimmed": true,
+   "spriteSourceSize": {
+    "x": 2,
+    "y": 2,
+    "w": 68,
+    "h": 46
+   },
+   "sourceSize": {
+    "w": 72,
+    "h": 50
+   }
+  },
+  "stray-body": {
+   "frame": {
+    "x": 268,
+    "y": 4,
+    "w": 130,
+    "h": 94
+   },
+   "rotated": false,
+   "trimmed": true,
+   "spriteSourceSize": {
+    "x": 2,
+    "y": 2,
+    "w": 130,
+    "h": 94
+   },
+   "sourceSize": {
+    "w": 134,
+    "h": 98
+   }
+  },
+  "stray-head": {
+   "frame": {
+    "x": 4,
+    "y": 308,
+    "w": 92,
+    "h": 92
+   },
+   "rotated": false,
+   "trimmed": true,
+   "spriteSourceSize": {
+    "x": 2,
+    "y": 2,
+    "w": 92,
+    "h": 92
+   },
+   "sourceSize": {
+    "w": 96,
+    "h": 96
+   }
+  },
+  "stray-horn": {
+   "frame": {
+    "x": 102,
+    "y": 308,
+    "w": 87,
+    "h": 91
+   },
+   "rotated": false,
+   "trimmed": true,
+   "spriteSourceSize": {
+    "x": 2,
+    "y": 2,
+    "w": 87,
+    "h": 91
+   },
+   "sourceSize": {
+    "w": 91,
+    "h": 95
+   }
+  },
+  "stray-leg": {
+   "frame": {
+    "x": 394,
+    "y": 568,
+    "w": 68,
+    "h": 46
+   },
+   "rotated": false,
+   "trimmed": true,
+   "spriteSourceSize": {
+    "x": 2,
+    "y": 2,
+    "w": 68,
+    "h": 46
+   },
+   "sourceSize": {
+    "w": 72,
+    "h": 50
+   }
+  },
+  "torch": {
+   "frame": {
+    "x": 4,
+    "y": 576,
+    "w": 152,
+    "h": 48
+   },
+   "rotated": false,
+   "trimmed": true,
+   "spriteSourceSize": {
+    "x": 2,
+    "y": 2,
+    "w": 152,
+    "h": 48
+   },
+   "sourceSize": {
+    "w": 156,
+    "h": 52
+   }
+  },
+  "torch-brass": {
+   "frame": {
+    "x": 162,
+    "y": 576,
+    "w": 152,
+    "h": 48
+   },
+   "rotated": false,
+   "trimmed": true,
+   "spriteSourceSize": {
+    "x": 2,
+    "y": 2,
+    "w": 152,
+    "h": 48
+   },
+   "sourceSize": {
+    "w": 156,
+    "h": 52
+   }
+  },
+  "wolf-body": {
+   "frame": {
+    "x": 195,
+    "y": 306,
+    "w": 156,
+    "h": 90
+   },
+   "rotated": false,
+   "trimmed": true,
+   "spriteSourceSize": {
+    "x": 2,
+    "y": 2,
+    "w": 156,
+    "h": 90
+   },
+   "sourceSize": {
+    "w": 160,
+    "h": 94
+   }
+  },
+  "wolf-ear": {
+   "frame": {
+    "x": 431,
+    "y": 196,
+    "w": 71,
+    "h": 73
+   },
+   "rotated": false,
+   "trimmed": true,
+   "spriteSourceSize": {
+    "x": 2,
+    "y": 2,
+    "w": 71,
+    "h": 73
+   },
+   "sourceSize": {
+    "w": 75,
+    "h": 77
+   }
+  },
+  "wolf-head": {
+   "frame": {
+    "x": 170,
+    "y": 405,
+    "w": 101,
+    "h": 82
+   },
+   "rotated": false,
+   "trimmed": true,
+   "spriteSourceSize": {
+    "x": 2,
+    "y": 2,
+    "w": 101,
+    "h": 82
+   },
+   "sourceSize": {
+    "w": 105,
+    "h": 86
+   }
+  },
+  "wolf-leg-back": {
+   "frame": {
+    "x": 478,
+    "y": 406,
+    "w": 84,
+    "h": 52
+   },
+   "rotated": false,
+   "trimmed": true,
+   "spriteSourceSize": {
+    "x": 2,
+    "y": 2,
+    "w": 84,
+    "h": 52
+   },
+   "sourceSize": {
+    "w": 88,
+    "h": 56
+   }
+  },
+  "wolf-leg-front": {
+   "frame": {
+    "x": 468,
+    "y": 568,
+    "w": 77,
+    "h": 44
+   },
+   "rotated": false,
+   "trimmed": true,
+   "spriteSourceSize": {
+    "x": 2,
+    "y": 2,
+    "w": 77,
+    "h": 44
+   },
+   "sourceSize": {
+    "w": 81,
+    "h": 48
+   }
+  },
+  "wolf-tail": {
+   "frame": {
+    "x": 514,
+    "y": 4,
+    "w": 141,
+    "h": 74
+   },
+   "rotated": false,
+   "trimmed": true,
+   "spriteSourceSize": {
+    "x": 2,
+    "y": 2,
+    "w": 141,
+    "h": 74
+   },
+   "sourceSize": {
+    "w": 145,
+    "h": 78
+   }
+  }
+ },
+ "meta": {
+  "app": "wolf-night art-pipeline",
+  "image": "actors.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 659,
+   "h": 628
+  },
+  "scale": "1"
+ }
+}

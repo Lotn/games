@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" />
+    <title>守夜：狼群來襲（正式版）</title>
+    <meta name="description" content="俯視角的農場防守遊戲。用乾草叉、彈弓、火把和護衛犬守住羊圈，撐過狼群來襲的五個夜晚。" />
+    <link rel="icon" type="image/png" href="./icon.png" />
+    <link rel="apple-touch-icon" href="./icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;700;900&family=Noto+Serif+TC:wght@900&display=swap" />
+    <script type="module" crossorigin src="./assets/index-DbHYNzbe.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-FAD5aKTY.css">
+    <style>.card{max-height:calc(100dvh - 32px)}</style>
+  </head>
+  <body>
+    <div id="stage"></div>
+    <canvas id="ovc"></canvas>
+    <div class="hud" id="hud"></div>
+    <div id="goal"></div>
+    <div id="tray"></div>
+    <div id="msg"></div>
+    <div id="banner"></div>
+    <button id="pauseBtn" aria-label="暫停"></button>
+    <div id="vtag">正式版 0.9.6</div>
+    <div class="cmds" id="cmds">
+      <span>護衛犬</span>
+      <button id="cmdT">狗：自動 ▾</button>
+      <button data-m="auto">自動<kbd>1</kbd></button>
+      <button data-m="herd">趕羊<kbd>2</kbd></button>
+    </div>
+    <div class="tc" id="joy"><div id="knob"></div></div>
+    <div class="tc" id="acts">
+      <button id="bShoot">彈弓</button><button id="bTorch">火把</button><button id="bRun">奔跑</button>
+      <button id="bFork" class="big">乾草叉</button>
+    </div>
+    <div id="ov" class="hide"></div>
+  </body>
+</html>

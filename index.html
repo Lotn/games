@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>守夜：狼群來襲／樹海一夜花</title>
+<meta name="description" content="兩款打開網頁就能玩的遊戲：守住羊圈的《守夜：狼群來襲》，和直式彈幕射擊《樹海一夜花》。手機、電腦都能玩。">
+<meta property="og:title" content="守夜：狼群來襲／樹海一夜花">
+<meta property="og:description" content="兩款打開網頁就能玩的遊戲，手機、電腦都能玩。">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0a0f14">
+<link rel="icon" type="image/png" href="home/icon.png">
+<link rel="apple-touch-icon" href="home/icon.png">
+<link rel="preload" as="font" type="font/woff2" href="shuhai/font/disp.woff2" crossorigin>
+<style>
+@font-face{font-family:Disp;src:url(shuhai/font/disp.woff2) format("woff2");font-display:block}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;height:100%;background:#0a0f14}
+body{display:flex;flex-direction:column;min-height:100vh;min-height:100dvh;height:auto;color:#f3efe4;font:16px/1.4 "PingFang TC","Noto Sans TC","Microsoft JhengHei",system-ui,sans-serif}
+h1{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+main{flex:1;display:flex;gap:4px;min-height:0}
+.game{flex:1 1 0;min-width:0;display:flex;flex-direction:column;color:inherit;text-decoration:none;background:var(--bar);transition:flex-grow .35s cubic-bezier(.2,.7,.2,1)}
+.art{position:relative;container-type:size;flex:1;min-height:200px;overflow:hidden;background:var(--bar)}
+.art .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:var(--pos);transition:filter .35s}
+.bar{display:flex;align-items:center;gap:16px;padding:18px 24px}
+.bar p{flex:1;min-width:0;margin:0}
+.bar b{display:block;font-size:19px;font-weight:700}
+.bar span{color:#ffffffb8;font-size:15px}
+.go{flex:none;display:flex;align-items:center;gap:9px;min-height:50px;padding:0 24px;border-radius:12px;background:var(--btn);color:var(--ink);box-shadow:0 0 0 3px var(--edge),0 5px 0 2px var(--edge);font-size:19px;font-weight:700;font-style:normal;transition:transform .08s}
+.go svg{width:15px;height:17px;fill:currentColor}
+.game:active .go{transform:translateY(3px)}
+.wolf{--bar:#17351f;--btn:#d6452f;--ink:#fff;--edge:#120d09;--pos:50% 0}
+.sea{--bar:#1c1a3c;--btn:#f7dce6;--ink:#3a1730;--edge:#0c0b20;--pos:50% 12%}
+.logo{position:absolute;left:50%;top:4.5%;transform:translateX(-50%);font:500 min(16.5cqh,21cqw)/1.1 Disp,"PMingLiU",serif;color:#fffdf4;text-shadow:0 0 .05em #0a0d20,0 0 .2em #0a0d20aa,0 0 .45em #ffd98a99;white-space:nowrap}
+.logo span{display:block;letter-spacing:.22em}
+.logo span+span{font-size:.467em;letter-spacing:.38em;margin:.14em 0 0 2.23em}
+.game:focus-visible{outline:4px solid #ffe27a;outline-offset:-4px;z-index:1}
+footer{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:2px 20px;padding:9px 24px calc(9px + env(safe-area-inset-bottom));color:#aeb6b8;font-size:13px}
+footer a{color:inherit;padding:4px 0}
+@media (hover:hover) and (min-width:761px){
+  main:hover .game:not(:hover) .bg{filter:brightness(.6)}
+  .game:hover{flex-grow:1.14}
+}
+@media (orientation:portrait){
+  main{flex-direction:column}
+  .bar{padding:12px 16px}.bar b{font-size:17px}.bar span{font-size:14px}
+  .go{min-height:46px;padding:0 18px;font-size:17px}
+  .sea{--pos:50% 8%}
+  .logo{font-size:min(24cqh,21cqw)}
+  footer{padding-inline:16px}
+}
+@media (max-height:520px) and (orientation:landscape){
+  .art{min-height:180px}.bar{padding:10px 14px;gap:10px}.bar b{font-size:16px}.bar span{display:none}
+  .go{min-height:44px;padding:0 16px;font-size:16px}
+  .logo{left:auto;right:3%;top:5%;transform:none;font-size:24cqh}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<h1>選一款遊戲</h1>
+<main>
+  <a class="game wolf" href="wolf-night/">
+    <div class="art"><picture><source media="(orientation:portrait) and (min-width:600px),(orientation:landscape) and (max-height:520px)" srcset="home/wolf-night-wide.webp"><img class="bg" src="home/wolf-night.webp" width="1024" height="1024" alt="守夜：狼群來襲"></picture></div>
+    <div class="bar"><p><b>農場防守</b><span>守住羊圈，撐過五個夜晚</span></p><i class="go"><svg viewBox="0 0 15 17" aria-hidden="true"><path d="M1 1.6v13.8c0 .8.8 1.2 1.5.8l11.6-6.9c.6-.4.6-1.2 0-1.6L2.500.8C1.800.4 1 .8 1 1.600z"/></svg>開始</i></div>
+  </a>
+  <a class="game sea" href="shuhai/">
+    <div class="art"><img class="bg" src="home/shuhai.webp" width="1024" height="1536" alt=""><div class="logo" role="img" aria-label="樹海一夜花"><span>樹海</span><span>一夜花</span></div></div>
+    <div class="bar"><p><b>彈幕射擊</b><span>閃過滿天花瓣，走進樹海深處</span></p><i class="go"><svg viewBox="0 0 15 17" aria-hidden="true"><path d="M1 1.6v13.8c0 .8.8 1.2 1.5.8l11.6-6.9c.6-.4.6-1.2 0-1.6L2.500.8C1.800.4 1 .8 1 1.600z"/></svg>開始</i></div>
+  </a>
+</main>
+<footer><span>進度會存在這個瀏覽器裡</span><a href="THIRD-PARTY-LICENSES.txt">音效與程式庫授權</a></footer>
+</body>
+</html>
