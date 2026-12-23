@@ -92,9 +92,9 @@ c+=gl*vec3(1.,.62,.28)*.5;float fg=exp(-z*.13);vec3 lc=mix(vec3(1.,.74,.42),k.rg
 float b=.5+.5*cos(a*8.+t*.2);float pr=.085*(.6+.4*b);c+=lc*.030/(r+.03);c=mix(c,vec3(1.,.95,.86),smoothstep(pr+.03,pr-.03,r)*.75);
 c+=lc*pow(max(0.,sin(a*11.+t*.3+sin(a*3.))),6.)*exp(-r*3.4)*.35;c*=1.-smoothstep(.45,1.25,r)*.55;o=vec4(c*k.a,1);}`,
 /* 頭目符卡背景：依頭目換圖騰 */
-spell: `uniform float kd;uniform vec3 ca,cb;
+spell: `uniform float kd;uniform vec3 ca,cb;uniform vec2 ct;
 float petal(vec2 p,float n,float r,float f){float a=atan(p.y,p.x);return length(p)-r*(f+(1.-f)*pow(abs(cos(a*n*.5)),.7));}
-void main(){vec2 p=vec2(v.x-.5,(v.y-.68)*asp);float r=length(p),a=atan(p.y,p.x);vec3 c=mix(cb,cb*.22,smoothstep(0.,.95,r));float tt=t*.5;
+void main(){vec2 p=(v-ct)*vec2(1.,asp);float r=length(p),a=atan(p.y,p.x);vec3 c=mix(cb,cb*.22,smoothstep(0.,.95,r));float tt=t*.5;
 float wv=fbm(vec2(a*2.+sin(r*5.-tt),r*5.-tt*.8));c+=ca*wv*wv*.34;float L=0.;
 if(kd<.5){vec2 q=vec2(abs(p.x),p.y);for(int i=0;i<4;i++){float fi=float(i);float sc=1.+fi*.85+fract(tt*.14)*.85;vec2 w=q/sc*vec2(1.,1.);float an=atan(w.y+.03,w.x);float rr=.42*(.55+.45*sin(an*2.+.7))*(1.+.1*sin(an*9.));float d=abs(length(w)-rr);L+=.0035/(d+.004)*(1.-fract(tt*.14)*.2)*exp(-fi*.35);vec2 e=w-vec2(.2,.12);L+=smoothstep(.006,.0,abs(length(e)-.055))*.6+smoothstep(.028,.022,length(e))*.5;}
 }else if(kd<1.5){for(int i=0;i<6;i++){float fi=float(i);float rr=fract(fi/6.+tt*.09);float n=9.+fi*2.;float aa=a+tt*(mod(fi,2.)<.5?.25:-.25);float R=rr*1.15;float sg=6.2832/n;float la=mod(aa,sg)-sg*.5;vec2 q=vec2(cos(la),sin(la))*r-vec2(R,0.);float d=length(q);L+=(smoothstep(.055*rr+.01,.05*rr+.004,d)*.55+.0016/(abs(d-.07*rr)+.004))*(1.-rr);L+=.0018/(abs(r-R)+.004)*(1.-rr);}
@@ -105,21 +105,27 @@ c+=ca*L*.62;c*=.72;o=vec4(c*k.a,1);}`
 };
 const BG = {
   progs: {}, cur: 'title', scroll: 0, speed: 1, tSpeed: 1, tint: [.05, .13, .16, 1], spell: 0, spellT: 0, kd: 0, ca: [1, 1, 1], cb: [.1, .1, .1], time: 0, dim: 1, tDim: 1,
+  ct: [.5, .78], cv: [0, 0], snap: false, // 花譜圖騰的中心（畫面比例，y 由下往上）和移動速度
   get(n) { return this.progs[n] || (this.progs[n] = GLR.program(GLR.vsFull, BG_COMMON + BG_SRC[n])); },
   set(n) { this.cur = n; this.get(n); this.spellT = 0; this.spell = 0; },
-  setSpell(on, kd, ca, cb) { this.spellT = on ? 1 : 0; if (on) { this.kd = kd; this.ca = ca; this.cb = cb; } },
-  update(dt) { this.time += dt; this.speed = lerp(this.speed, this.tSpeed, 1 - Math.exp(-dt * 1.5)); this.scroll += dt * this.speed; this.spell += clamp(this.spellT - this.spell, -dt * 1.6, dt * 1.6); this.dim += clamp(this.tDim - this.dim, -dt * 1.5, dt * 1.5); },
+  setSpell(on, kd, ca, cb) { if (on && this.spell < .02) this.snap = true; this.spellT = on ? 1 : 0; if (on) { this.kd = kd; this.ca = ca; this.cb = cb; } },
+  /* 圖騰中間的空洞跟著頭目：對準她要去的位置，起步和停下都放慢。花譜剛開始時直接對準；收掉、退場、暫停時停在原地 */
+  follow(dt) {
+    const b = G.boss; if (!this.spellT || !b || b.dead || b.state === 'defeat') return; const m = b.mv, x = clamp((m ? m.x1 : b.x) / FW, .15, .85), y = clamp(1 - (m ? m.y1 : b.y) / FH, .55, .87), c = this.ct, v = this.cv;
+    if (this.snap) { this.snap = false; c[0] = x; c[1] = y; v[0] = v[1] = 0; return; } const w = 3.4, e = Math.exp(-w * dt); [x, y].forEach((g, i) => { const d = c[i] - g, q = (v[i] + w * d) * dt; v[i] = (v[i] - w * q) * e; c[i] = g + (d + q) * e; });
+  },
+  update(dt) { this.follow(dt); this.time += dt; this.speed = lerp(this.speed, this.tSpeed, 1 - Math.exp(-dt * 1.5)); this.scroll += dt * this.speed; this.spell += clamp(this.spellT - this.spell, -dt * 1.6, dt * 1.6); this.dim += clamp(this.tDim - this.dim, -dt * 1.5, dt * 1.5); },
   draw1(n, a) {
     const gl = GLR.gl, P = this.get(n); gl.useProgram(P.p);
     gl.uniform1f(P.u.t, this.time % 1000); if (P.u.s) gl.uniform1f(P.u.s, this.scroll); if (P.u.asp) gl.uniform1f(P.u.asp, FH / FW);
     if (P.u.k) gl.uniform4f(P.u.k, this.tint[0], this.tint[1], this.tint[2], a);
-    if (n === 'spell') { gl.uniform1f(P.u.kd, this.kd); gl.uniform3fv(P.u.ca, this.ca); gl.uniform3fv(P.u.cb, this.cb); }
+    if (n === 'spell') { gl.uniform1f(P.u.kd, this.kd); gl.uniform3fv(P.u.ca, this.ca); gl.uniform3fv(P.u.cb, this.cb); gl.uniform2fv(P.u.ct, this.ct); }
     GLR.tri();
   },
   draw() {
-    const gl = GLR.gl; GLR.full(GLR.bgT); gl.disable(gl.BLEND);
-    const k = smooth(this.spell);
-    if (k < 1) this.draw1(this.cur, 1);
-    if (k > 0) { gl.enable(gl.BLEND); gl.blendColor(k, k, k, k); gl.blendFunc(gl.CONSTANT_ALPHA, gl.ONE_MINUS_CONSTANT_ALPHA); this.draw1('spell', 1); gl.disable(gl.BLEND); }
+    const gl = GLR.gl, k = smooth(this.spell), a = k < 1 && Scene.ready(this.cur), b = k > 0 && Scene.ready('spell' + this.kd);
+    GLR.bgSize((k >= 1 || a) && (k <= 0 || b)); GLR.full(GLR.bgT); gl.disable(gl.BLEND); // 手繪場景取樣便宜，可以用較高的解析度
+    if (k < 1) { if (!a || !Scene.draw(this.cur, this, this.cur === 'heart' ? this.tint[3] || 1 : 1)) this.draw1(this.cur, 1); }
+    if (k > 0) { gl.enable(gl.BLEND); gl.blendColor(k, k, k, k); gl.blendFunc(gl.CONSTANT_ALPHA, gl.ONE_MINUS_CONSTANT_ALPHA); if (!b || !Scene.spell(this)) this.draw1('spell', 1); gl.disable(gl.BLEND); }
   }
 };

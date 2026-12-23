@@ -14,6 +14,7 @@
 <link rel="preload" as="font" type="font/woff2" href="shuhai/font/disp.woff2" crossorigin>
 <style>
 @font-face{font-family:Disp;src:url(shuhai/font/disp.woff2) format("woff2");font-display:block}
+@font-face{font-family:Upd;src:url(shuhai/font/upd.woff2) format("woff2");font-weight:700;font-display:block}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 html,body{margin:0;height:100%;background:#0a0f14}
 body{display:flex;flex-direction:column;min-height:100vh;min-height:100dvh;height:auto;color:#f3efe4;font:16px/1.4 "PingFang TC","Noto Sans TC","Microsoft JhengHei",system-ui,sans-serif}
@@ -32,11 +33,16 @@ main{flex:1;display:flex;gap:4px;min-height:0}
 .wolf{--bar:#17351f;--btn:#d6452f;--ink:#fff;--edge:#120d09;--pos:50% 0}
 .sea{--bar:#1c1a3c;--btn:#f7dce6;--ink:#3a1730;--edge:#0c0b20;--pos:70% 50%}
 .town{--bar:#1f5570;--btn:#ffd34f;--ink:#3a2b35;--edge:#0e2a38;--pos:50% 0}
-.logo{position:absolute;left:4%;top:3.5%;font:500 min(15.5cqh,17.5cqw)/1.05 Disp,"PMingLiU",serif;color:#fffdf4;text-shadow:0 0 .05em #0a0d20,0 0 .2em #0a0d20aa,0 0 .3em #0a0d20cc,0 0 .5em #ffd98a80;white-space:nowrap}
+.sea .art::after{content:"";position:absolute;inset:0;background:radial-gradient(130% 62% at 18% 104%,#080824e0 25%,#08082400 100%)}
+.ttl{position:absolute;left:4%;right:2%;bottom:3.5%;z-index:1}
+.upd{display:flex;align-items:center;gap:.45em;margin:0 0 .3em;font:700 min(7cqh,6.6cqw)/1 Upd,"PMingLiU",serif;letter-spacing:.05em;color:#ffde82;white-space:nowrap;text-shadow:0 0 .15em #04041a,0 0 .5em #04041a}
+.upd b{padding:.2em .24em .24em .3em;background:#ffcd54;color:#1e1234;text-shadow:none;box-shadow:0 0 .8em #ffbe5066}
+.upd i{display:inline-block;width:.24em;height:.24em;margin:0 .22em .26em .16em;background:currentColor;transform:rotate(45deg)}
+.logo{font:500 min(15.5cqh,17.5cqw)/1.05 Disp,"PMingLiU",serif;color:#fffdf4;text-shadow:0 0 .05em #0a0d20,0 0 .2em #0a0d20aa,0 0 .3em #0a0d20cc,0 0 .5em #ffd98a80;white-space:nowrap}
 .logo span{display:block;letter-spacing:.22em}
 .logo span+span{font-size:.467em;letter-spacing:.38em;margin:.14em 0 0 2.23em}
 @container (min-aspect-ratio:14/10){
-  .art .logo{display:flex;align-items:baseline;top:3%;font-size:16.5cqh}
+  .art .logo{display:flex;align-items:baseline;font-size:16.5cqh}
   .art .logo span+span{font-size:.56em;letter-spacing:.2em;margin:0 0 0 .3em}
 }
 .game:focus-visible{outline:4px solid #ffe27a;outline-offset:-4px;z-index:1}
@@ -55,13 +61,13 @@ footer a{color:inherit;padding:4px 0}
   .bar{padding:12px 16px}.bar b{font-size:17px}.bar span{font-size:14px}
   .go{min-height:46px;padding:0 18px;font-size:17px}
   .logo{font-size:min(20cqh,17cqw)}
-  .art .logo{font-size:min(21cqh,12.5cqw)}
+  .art .logo{font-size:min(10vw,5vh)}.upd{font-size:min(4.2vw,2.1vh)}
   footer{padding-inline:16px}
 }
 @media (max-height:520px) and (orientation:landscape){
   .art{min-height:180px}.bar{padding:10px 14px;gap:10px}.bar b{font-size:16px}.bar span{display:none}
   .go{min-height:44px;padding:0 16px;font-size:16px}
-  .logo{top:4%;font-size:min(20cqh,13cqw)}
+  .logo{font-size:min(20cqh,13cqw)}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
@@ -74,7 +80,7 @@ footer a{color:inherit;padding:4px 0}
     <div class="bar"><p><b>農場防守</b><span>守住羊圈，撐過五個夜晚</span></p><i class="go"><svg viewBox="0 0 15 17" aria-hidden="true"><path d="M1 1.6v13.8c0 .8.8 1.2 1.5.8l11.6-6.9c.6-.4.6-1.2 0-1.6L2.500.8C1.800.4 1 .8 1 1.600z"/></svg>開始</i></div>
   </a>
   <a class="game sea" href="shuhai/">
-    <div class="art"><img class="bg" src="home/shuhai-cover.webp" width="1600" height="900" alt=""><div class="logo" role="img" aria-label="樹海一夜花"><span>樹海</span><span>一夜花</span></div></div>
+    <div class="art"><img class="bg" src="home/shuhai-cover.webp" width="1600" height="900" alt=""><div class="ttl"><p class="upd"><b>更新</b><span>全新場景<i></i>音樂</span></p><div class="logo" role="img" aria-label="樹海一夜花"><span>樹海</span><span>一夜花</span></div></div></div>
     <div class="bar"><p><b>彈幕射擊</b><span>閃過滿天花瓣，走進樹海深處</span></p><i class="go"><svg viewBox="0 0 15 17" aria-hidden="true"><path d="M1 1.6v13.8c0 .8.8 1.2 1.5.8l11.6-6.9c.6-.4.6-1.2 0-1.6L2.500.8C1.800.4 1 .8 1 1.600z"/></svg>開始</i></div>
   </a>
   <a class="game town" href="town/">

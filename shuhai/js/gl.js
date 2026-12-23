@@ -90,12 +90,13 @@ const GLR = {
     let w = Math.round(cssW * dpr), h = Math.round(cssH * dpr);
     const lim = [540, 760, 1080][this.quality]; if (w > lim) { h = Math.round(h * lim / w); w = lim; }
     this.w = w; this.h = h; this.cv.width = w; this.cv.height = h;
-    const bw = min(w, [170, 270, 360][this.quality]);
-    this.bgT = this.target(bw, bw * h / w, this.bgT);
+    this.bgHi = undefined; this.bgSize(false);
     this.scT = this.target(w, h, this.scT);
     this.b1 = this.target(w / 4, h / 4, this.b1); this.b2 = this.target(w / 4, h / 4, this.b2);
     this.b3 = this.target(w / 12, h / 12, this.b3); this.b4 = this.target(w / 12, h / 12, this.b4);
   },
+  /* 背景畫布大小：程式場景用小的，手繪場景用大的 */
+  bgSize(hi) { hi = !!hi; if (hi === this.bgHi) return; this.bgHi = hi; const bw = min(this.w, (hi ? [320, 480, 720] : [170, 270, 360])[this.quality]); this.bgT = this.target(bw, bw * this.h / this.w, this.bgT); },
   full(dst) {
     const gl = this.gl; gl.bindFramebuffer(gl.FRAMEBUFFER, dst ? dst.f : null);
     gl.viewport(0, 0, dst ? dst.w : this.w, dst ? dst.h : this.h);

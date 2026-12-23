@@ -3,7 +3,7 @@
 這個資料夾的字型都是只留下遊戲用字的子集檔，原字型皆以 SIL Open Font License 1.1 授權。
 These files are subsets. All originals are licensed under the SIL Open Font License, Version 1.1.
 
-disp.woff2, dispb.woff2  Chiron Sung HK      Copyright 2025 The Chiron Sung HK Project Authors (https://github.com/chiron-fonts/chiron-sung-hk).
+disp.woff2, dispb.woff2, upd.woff2  Chiron Sung HK      Copyright 2025 The Chiron Sung HK Project Authors (https://github.com/chiron-fonts/chiron-sung-hk).
 text.woff2               Chiron Hei HK       Copyright 2025 The Chiron Hei HK Project Authors (https://github.com/chiron-fonts/chiron-hei-hk).
 num.woff2                Cormorant Infant    Copyright 2015 the Cormorant Project Authors (github.com/CatharsisFonts/Cormorant)
 

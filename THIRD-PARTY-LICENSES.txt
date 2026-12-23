@@ -25,10 +25,15 @@
 ------------------
 
 字型（SIL Open Font License 1.1，只留下遊戲用到的字）
-  shuhai/font/disp.woff2、dispb.woff2   Chiron Sung HK
+  shuhai/font/disp.woff2、dispb.woff2、upd.woff2   Chiron Sung HK
   shuhai/font/text.woff2                Chiron Hei HK
   shuhai/font/num.woff2                 Cormorant Infant
   版權和授權全文在 shuhai/font/LICENSE.txt。
+
+音源（MIT License，用來演奏音樂和部分音效，旋律與編曲為本遊戲原創）
+  Fluid (R3) General MIDI SoundFont
+  Copyright (c) 2000-2002, 2008 Frank Wen
+  授權全文在 shuhai/audio/LICENSE.txt。
 
 沒有使用外部程式庫。
 
