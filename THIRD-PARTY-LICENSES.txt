@@ -1,7 +1,7 @@
 第三方授權
 ==========
 
-這份檔案只列出網站裡用到的別人的作品。兩款遊戲本身的程式、圖像、音樂和文字沒有另外授權，權利屬於作者。
+這份檔案只列出網站裡用到的別人的作品。三款遊戲本身的程式、圖像、音樂和文字沒有另外授權，權利屬於作者。
 
 
 守夜：狼群來襲 wolf-night/
@@ -29,6 +29,23 @@
   shuhai/font/text.woff2                Chiron Hei HK
   shuhai/font/num.woff2                 Cormorant Infant
   版權和授權全文在 shuhai/font/LICENSE.txt。
+
+沒有使用外部程式庫。
+
+
+擦出一座小鎮 town/
+------------------
+
+樂器錄音（CC0 1.0，公眾領域）
+  Versilian Studios 的 VSCO 2 Community Edition 和 Versilian Community Sample Library
+  https://github.com/sgossner/VSCO-2-CE
+  https://github.com/sgossner/VCSL
+  用到的錄音列在 town/CREDITS.md。
+  授權全文：https://creativecommons.org/publicdomain/zero/1.0/
+
+字型（SIL Open Font License 1.1，由 Google Fonts 載入，沒有放在這個網站裡）
+  Huninn 粉圓
+  https://openfontlicense.org
 
 沒有使用外部程式庫。
 
