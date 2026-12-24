@@ -1,7 +1,7 @@
 第三方授權
 ==========
 
-這份檔案只列出網站裡用到的別人的作品。三款遊戲本身的程式、圖像、音樂和文字沒有另外授權，權利屬於作者。
+這份檔案只列出網站裡用到的別人的作品。四款遊戲本身的程式、圖像、音樂和文字沒有另外授權，權利屬於作者。
 
 
 守夜：狼群來襲 wolf-night/
@@ -53,6 +53,24 @@
   https://openfontlicense.org
 
 沒有使用外部程式庫。
+
+
+滿珠湯 manzhu/
+--------------
+
+錄音（CC0 1.0，公眾領域）
+  Versilian Community Sample Library，https://github.com/sgossner/VCSL
+  Freesound 錄音，https://freesound.org
+  用到的錄音列在 manzhu/audio/CREDITS.md。
+  授權全文：https://creativecommons.org/publicdomain/zero/1.0/
+
+字型（SIL Open Font License 1.1，只留下遊戲用到的字）
+  Chiron Sung HK、Chiron GoRound TC、WDXL Lubrifont TC、Shippori Antique B1、Bodoni Moda
+  版權和授權全文在 manzhu/fonts/LICENSE.txt。
+
+程式庫（MIT License）
+  three.js 0.187.0，Copyright © 2010-2026 three.js authors
+  授權全文在 manzhu/lib/three-LICENSE.txt。
 
 
 ========================================================================

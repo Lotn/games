@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<title>滿珠湯</title>
+<meta name="description" content="打中湯口，讓珠子淹滿老澡堂。夜裡的老澡堂、一台老柏青哥，中了獎，滿滿的鋼珠一口氣湧進來。免費、不花真錢，珠子不能兌換。手機、電腦都能玩。">
+<meta property="og:title" content="滿珠湯">
+<meta property="og:description" content="打中湯口，讓珠子淹滿老澡堂。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://lotn.github.io/games/manzhu/">
+<meta property="og:image" content="https://lotn.github.io/games/manzhu/cover.jpg">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="720">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b1a2a">
+<link rel="icon" type="image/png" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="talk.css">
+<link rel="preload" as="image" href="art/title_tall.webp" media="(orientation:portrait)">
+<link rel="preload" as="image" href="art/title_wide.webp" media="(orientation:landscape)">
+</head>
+<body>
+<canvas id="view" aria-label="柏青哥機台"></canvas>
+<div id="cover" aria-hidden="true"><i><s class="sm"></s><s class="sm b"></s><s class="lt"></s><s class="lt b"></s><s class="dk"></s><s class="bl"></s><s class="bl"></s><s class="bl"></s><s class="bl"></s><b></b></i></div>
+<div id="pops" aria-hidden="true"></div>
+<div id="cry" aria-hidden="true"></div>
+<div id="sum" hidden>
+  <div class="sgn"><div class="win"><b class="gh" aria-hidden="true"></b><b id="sumN">0</b></div></div>
+  <div id="sumP" class="en"><span class="pl g" id="sumT"></span><div class="win am" id="sumW"><b id="sumM"></b></div></div>
+  <div id="slip" hidden><i class="slit"></i><div class="cut"><div class="paper"><p><b id="slK"></b><em id="slC"></em></p><p><small id="slL"></small><strong id="slN"></strong></p></div></div></div>
+</div>
+<div id="press" hidden aria-hidden="true"><b class="pl r">按住蓄水壓</b><div class="pipe"><i id="pressF"></i></div></div>
+<div id="depth" hidden><div class="tube"><i id="depF"></i></div><div class="en"><div class="win am"><b class="gh" aria-hidden="true">88</b><b id="depN">0</b></div><small class="pl">公分</small></div></div>
+<header id="top" hidden>
+  <div class="en" id="tag"><span class="pl v">持<br>珠</span><div class="win" id="ballW"><b class="gh" aria-hidden="true"></b><b id="balls">0</b><u id="ballU"></u></div><span class="pl v">木<br>桶</span><div class="win am" id="bk"><b class="gh" aria-hidden="true"></b><b id="buckets">0</b><u id="bkU"></u></div></div>
+  <button id="stamps"></button>
+  <div class="en" id="hot" hidden><span class="pl r">熱湯</span><div class="win"><b class="gh" aria-hidden="true">88</b><b id="hotN">0</b></div><span class="pl r">轉</span><em class="pl y" id="chain" hidden></em></div>
+</header>
+<div id="toasts" role="status"></div>
+<footer id="bar" hidden>
+  <p id="goal"><span id="goalT"></span><i id="lamps" hidden><i></i><i></i><i></i><i></i><i></i></i></p>
+  <nav id="rack"><button data-t="card" id="bMenu"><b>集點</b><i id="rCard"></i></button><button data-t="build" id="bBuild"><b>擴建</b><i id="rBuild"></i></button><button data-t="book"><b>圖鑑</b><i id="rBook"></i></button><button data-t="wear" id="rkWear"><b>換裝</b><i id="rWear"></i></button><button data-t="set"><b>設定</b><i>玩法</i></button></nav>
+  <div id="ctl"><label id="pw"><span>火力</span><input id="power" class="tap" type="range" min="0" max="100" value="62" aria-label="火力"></label>
+    <button id="bAuto" class="key" aria-pressed="false"><span class="wd">自動</span><i class="lk"></i></button><button id="bFire" class="lamp r"><span>發射</span></button></div>
+</footer>
+<section id="title">
+  <div class="menu">
+    <div class="tw"><div class="shade"><h1 id="tkt" aria-label="滿珠湯，專用入浴券，不能換現金"></h1></div></div>
+    <div class="stubw"><div class="shade"><button id="go" disabled aria-label="燒水中"></button></div>
+      <div id="mouth" class="en"><i class="slit"></i><div id="load"><span class="pl">燒水中</span><div class="win am"><b class="gh" aria-hidden="true">188</b><b id="loadN">0</b></div><span class="pl">%</span></div><button id="bGet" class="lamp r" hidden><span>取票</span></button></div></div>
+    <p id="hint" aria-hidden="true">沿著虛線撕開</p>
+    <div id="items" hidden>
+      <button data-t="story"><b>故事</b><i id="mStory"></i></button>
+      <button data-t="book"><b>圖鑑</b><i id="mBook"></i></button>
+      <button data-t="wear"><b>換裝</b><i id="mWear"></i></button>
+      <button data-t="set"><b>設定</b><i>玩法</i></button>
+      <button id="mNew"><b>重來</b><i>清掉進度</i></button>
+    </div>
+    <p id="hello" hidden></p>
+  </div>
+</section>
+<section id="talk" hidden aria-label="對話"><div class="box"><div id="tkFace" aria-hidden="true"></div><b id="tkName"></b><p id="tkText" aria-live="polite"></p><span class="more" aria-hidden="true"></span></div><div id="tkAsk"></div></section>
+<button id="tkSkip" hidden>跳過</button>
+<div id="point" hidden aria-hidden="true"></div>
+<button id="snd" hidden aria-label="聲音關著，點一下打開">聲音關著</button>
+<section id="sheet" hidden role="dialog" aria-modal="true" aria-label="湯屋"><div class="card">
+  <div class="head"><div id="tabs" role="tablist"></div><button id="bClose" aria-label="關閉"><b>關</b></button></div>
+  <div id="body5">
+    <div id="p-card"></div><div id="p-build" hidden></div><div id="p-wear" hidden></div><div id="p-book" hidden></div><div id="p-story" hidden></div>
+    <div id="p-set" hidden>
+      <label class="set"><span>音樂</span><input id="vMusic" class="tap" type="range" min="0" max="100" value="70"></label>
+      <label class="set"><span>音效</span><input id="vSfx" class="tap" type="range" min="0" max="100" value="85"></label>
+      <div class="keys"><button id="bSound" class="key" aria-pressed="true"><span class="wd">聲音</span><i class="lk"></i></button><label class="key wide2"><input id="calm" type="checkbox"><span class="wd">少閃光和晃動</span><i class="lk"></i></label></div>
+      <h3>畫質</h3><div class="keys" id="qkeys" role="group" aria-label="畫質"></div><select id="qual" hidden><option value="auto">自動</option><option value="high">漂亮</option><option value="mid">平衡</option><option value="low">順暢</option></select>
+      <div class="sheet1"><h3>怎麼玩</h3>
+      <ol><li>按住畫面、發射鈕或空白鍵，珠子就會一直打出去。左右拖曳或轉火力的水龍頭，可以調整落點。</li><li>珠子進中間的<b>湯口</b>，滾筒轉一次，最多先存四次。</li><li>前兩個圖案一樣就是<b>聽牌</b>。燈籠亮越多盞，機會越高；鴨群跑過去，很有機會；豚老闆頭上發光，這一轉一定中。</li><li>中大份量的獎會先<b>蓄水壓</b>，按住或連打，最多多倒五成。</li><li>倒完珠子，<b>大閘門</b>會開一陣子。按住狂射，連進越多顆，倍率越高。</li><li>中獎後是<b>熱湯時間</b>，特別容易再中。連莊越多，倒的珠子越多，滿出來就淹掉澡堂。</li></ol>
+      <p class="fine">平常每轉的中獎率約 1/20，太久沒中會慢慢提高；熱湯時間是 1/7。純粹好玩，沒有儲值，珠子也不能兌換。</p></div>
+      <button id="bHome" class="btn wide">回開始選單</button>
+      <div class="sheet1"><h3>存檔</h3>
+      <p>進度存在這個瀏覽器裡。要換手機或電腦玩，把存檔碼複製過去。</p>
+      <textarea id="code" rows="3" aria-label="存檔碼" placeholder="把存檔碼貼在這裡，再按讀取" spellcheck="false"></textarea></div>
+      <div class="btns"><button class="btn" id="bCopy">產生並複製</button><button class="btn" id="bLoad">讀取</button><button class="btn" id="reset">從頭開始</button></div><p id="codeMsg" class="onti" role="status"></p>
+    </div>
+  </div>
+</div></section>
+<section id="prize" hidden role="dialog" aria-modal="true" aria-label="集滿一張"><div class="pbox"><div class="shade"><div id="prTop"><p>集滿一張</p><div id="prIcon"></div><small id="prKind"></small><h2 id="prName"></h2><span class="seal big">湯</span></div></div><div class="shade"><button id="prGo"></button></div><button id="prNo" class="btn">先收著</button></div></section>
+<script>
+{ // 開不起 3D 時直接說清楚，不要卡在載入
+  const oops = () => { const g = document.getElementById('go'), h = document.getElementById('hello'); if (g.disabled) { document.querySelector('.stubw').hidden = true; h.hidden = false; h.textContent = '這個瀏覽器開不起 3D 畫面。請換 Chrome、Edge 或 Safari 的新版，並確認硬體加速有打開。'; } };
+  addEventListener('error', oops); addEventListener('unhandledrejection', oops);
+}
+</script>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
