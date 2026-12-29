@@ -1,0 +1,87 @@
+Sounds in this game (龍眠公會)
+
+1. Fluid R3 GM (MIT)
+Copyright: 
+
+    Copyright © 2000-2002, 2008 Frank Wen
+    Copyright © 2008 Toby Smithe
+    
+Contributors (quoting from README):
+
+"Fluid was constructed in part from samples found in the public domain that I
+edited/cleaned/remixed/programmed and largely from recordings of my own and
+in conjunction with the people below who helped along the way:
+
+Suren M. Seron
+Scott Hanan
+Steve Aupperle
+Chris Gillman
+Alex Taubr
+Chris Prola
+Andrew Klenk
+Winfried Hubbe 
+Dylan
+Tim
+Gort
+Uros Katic 
+Ethan Winer (http://www.ethanwiner.com)"
+
+License:
+
+ From README: 
+  "I hereby release Fluid under the MIT license, as described in COPYING."
+
+ Permission is hereby granted, free of charge, to any person
+ obtaining a copy of this software and associated documentation
+ files (the "Software"), to deal in the Software without
+ restriction, including without limitation the rights to use,
+ copy, modify, merge, publish, distribute, sublicense, and/or sell
+ copies of the Software, and to permit persons to whom the
+ Software is furnished to do so, subject to the following
+ conditions:
+
+ The above copyright notice and this permission notice shall be
+ included in all copies or substantial portions of the Software.
+
+ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+ EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES
+ OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+ NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT
+ HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+ WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+ FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR
+ OTHER DEALINGS IN THE SOFTWARE.
+
+2. Versilian Community Sample Library (github.com/sgossner/VCSL): CC0 1.0
+3. VSCO 2 Community Edition (github.com/sgossner/VSCO-2-CE), Versilian Studios: CC0 1.0
+4. Everything else is synthesized for this game. Melodies are original.
+5. Recordings from freesound.org, each released by its author under CC0 1.0 (public domain dedication). Short
+   excerpts were taken from the ESC-50 collection (github.com/karolpiczak/ESC-50, K. J. Piczak), whose LICENSE
+   file lists the licence of every source clip; only clips marked CC0 there were used:
+   - door hinge squeak creak o,c.aiff, by kyles: freesound.org sound 51805
+   - door knock.wav, by XxBirdoxX: freesound.org sound 52290
+   - clock_tick_close.wav, by life_interconnected: freesound.org sound 62849
+   - Buddy Bark.wav, by InDaHouse20: freesound.org sound 114587
+   - Rooster and chicks.mp3, by Barbamiz: freesound.org sound 116135
+   - Polite Clapping with no Yelling, by dianadesim: freesound.org sound 130330
+   - 01 baby crying hard and long.wav, by PickleJones: freesound.org sound 151080
+   - LBS_FX DOG Small Alert Bark001.wav, by LittleBigSounds: freesound.org sound 163459
+   - Cow mooing in south of France (Limousin), by felix.blume: freesound.org sound 163727
+   - glass-shattering_01.ogg, by C_Rogers: freesound.org sound 203375
+   - footsteps on wood, by Mydo1: freesound.org sound 198962
+   - A dog barking (close recording), by felix.blume: freesound.org sound 199261
+   - Foley Small Fly.WAV, by jamesrodavidson: freesound.org sound 195517
+   - rooster_crows_outside.aif, by jsbarrett: freesound.org sound 200339
+   - Chihuahua Barks, by Mewsel: freesound.org sound 208030
+   - Cat meowing x5, by peridactyloptrix: freesound.org sound 214759
+   - cheering and clapping crowd 2, by AlaskaRobotics: freesound.org sound 221567
+   - Cat meow, by philsapphire: freesound.org sound 256452
+6. CC0 1.0 sound packs from the collection github.com/Robj1925/free-sfx-library (licences in its licenses folder):
+   - 100-CC0-SFX
+   - 100-CC0-wood-metal-SFX
+   - 40-cc0-water-splash-slime-sfx
+   - 80-CC0-creature-SFX (human-voiced creature sounds; the stomach growl is made from its grunt_02 and troll_01)
+   - Micro Pack - Organic Wooshes
+   - soundkit/sfx
+   - warfork-cc0/sounds/players/female
+   - warfork-cc0/sounds/players/male

@@ -1,0 +1,3 @@
+#toast div:has(>.cgo){display:flex;align-items:center}#toast .cgo{width:48px;height:48px;margin:-10px 8px -6px -10px;animation:cgo .22s cubic-bezier(.2,1.5,.4,1) both}
+@keyframes cgo{0%{scale:.6;opacity:0}}
+@media(prefers-reduced-motion:reduce){#toast .cgo{animation:none}}

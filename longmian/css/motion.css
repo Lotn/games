@@ -1,0 +1,18 @@
+#game{position:fixed;inset:var(--bar,0px) 0 0;transform:translateZ(0);overflow:hidden;background:#dfeefb}
+#fx{position:fixed;inset:var(--bar,0px) 0 0;z-index:90;pointer-events:none;overflow:hidden;contain:strict}
+#fx>*{margin-top:calc(var(--bar,0px)*-1)}
+.fb0{position:absolute;will-change:transform,opacity}.fb0 img,.fb0 svg{display:block;max-width:none}
+.gho{position:absolute;inset:0;pointer-events:none}.gho *{pointer-events:none!important}
+.flh{border-radius:4px}
+.tgl i{display:block;width:100%;height:100%;transform:skewX(-9deg);border-radius:4px}.tgl.sl i{background:linear-gradient(90deg,#1ba3f500,#1ba3f5 60%,#fff)}
+.gch b{display:flex;align-items:center;justify-content:center;gap:3px;min-width:118px;height:38px;padding:0 12px 0 7px;font:800 24px/1 var(--fn);white-space:nowrap}
+.gch.sl b{background:#ffd43b;color:#3d2a00;transform:skewX(-14deg);box-shadow:-7px 0 0 #1f3a5f}
+.lvb>div{position:absolute;translate:-50% -50%;white-space:nowrap}.lvb b{display:block;font:800 50px/1 var(--fn)}.lvb small{font:900 .5em/1 var(--ft);margin-left:5px}
+.lvb.sl>div{padding:9px 38px 11px 32px;background:#1f3a5f;transform:skewX(-14deg);box-shadow:10px 0 0 #1ba3f5,18px 0 0 #ffd43b,-8px 0 0 #1ba3f5}.lvb.sl b{color:#fff;transform:skewX(6deg)}
+.bld,.shn{overflow:hidden}.bld>div{position:absolute;top:-4%;height:108%;transform:skewX(-14deg);background:#1ba3f5;will-change:translate}.bld i{position:absolute;top:0;bottom:0}.bld i:nth-child(1){left:-34px;width:18px;background:#ffd43b}.bld i:nth-child(2){left:0;width:34%;background:#1f3a5f}.bld i:nth-child(3){right:-26px;width:14px;background:#fff}
+.shn i{position:absolute;top:0;bottom:0;left:0;transform:skewX(-18deg);background:linear-gradient(90deg,#fff0,#ffffffd9 40%,#ffffffd9 60%,#fff0)}
+.stk1>div{position:absolute;right:0;top:0;translate:0 -50%;display:flex;align-items:center}.stk1 i{display:block;width:110px;height:7px;margin-right:-8px;background:linear-gradient(90deg,#ffd43b00,#ffd43b 70%,#fff)}
+@media(min-width:960px){.lvb b{font-size:70px}.gch b{height:44px;font-size:28px}}
+.calm .quake{animation:none}
+.fx .sbody,.fx .card,.fx .rep{overflow-x:hidden}
+#fx .gho>.modal{pointer-events:none}
