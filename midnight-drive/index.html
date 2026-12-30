@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<title>深夜兜風</title>
+<meta name="description" content="深夜的海邊城市，你開車停在公共電話旁，接到今晚的乘客。卡帶一放，整條街跟著音樂亮起來。《深夜兜風》是一款 city pop 風的節奏遊戲，跟著拍子點畫面或敲鍵盤，一路衝進 Fever Time！">
+<meta property="og:title" content="深夜兜風">
+<meta property="og:description" content="深夜的海邊城市，你開車停在公共電話旁，接到今晚的乘客。卡帶一放，整條街跟著音樂亮起來。《深夜兜風》是一款 city pop 風的節奏遊戲，跟著拍子點畫面或敲鍵盤，一路衝進 Fever Time！">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://lotn.github.io/games/midnight-drive/">
+<meta property="og:image" content="https://lotn.github.io/games/midnight-drive/cover.jpg">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="720">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#1c1262">
+<link rel="icon" type="image/png" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<style>
+:root{color-scheme:dark}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;overflow:hidden;background:#0f3da8;color:#fff4de;font:16px/1.7 TC,"Noto Sans TC",system-ui,sans-serif;overscroll-behavior:none;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+canvas{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:none}
+#msg{position:fixed;inset:0;display:grid;place-items:center;text-align:center;padding:24px;font-size:19px;background:#0f3da8;transition:opacity .5s}
+#msg.off{opacity:0;pointer-events:none}
+#cred{position:fixed;right:10px;top:8px;z-index:2;font-size:13px;max-width:min(330px,calc(100vw - 84px))}
+#cred summary{cursor:pointer;list-style:none;text-align:right;padding:11px 8px;text-shadow:0 1px 4px #071a5c}
+#cred summary::-webkit-details-marker{display:none}
+#cred summary:focus-visible{outline:2px solid #ffe08a}
+#cred p{margin:0;padding:12px 14px;background:#fff4de;color:#13204f;user-select:text;-webkit-user-select:text}
+#cred a{color:#8a1f5c}
+#cred[hidden]{display:none}
+</style>
+</head>
+<body>
+<canvas id="gl"></canvas>
+<canvas id="hud" tabindex="0" aria-label="深夜兜風，音樂節奏遊戲。F、空白鍵、J 或左、下、右方向鍵打拍子，方向鍵移動選單，Enter 確定，Esc 暫停。"></canvas>
+<details id="cred"><summary>聲音和字型出處</summary><p>薩克斯風錄音：Karoryfer Weresax（CC0）。電貝斯和電吉他錄音：Karoryfer Black And Blue Basses、Black And Green Guitars（CC0）。部分鼓聲：Stargate DAW Sample Pack（CC0）。其他樂器錄音：FreePats FM Piano 1、Synth Brass 1（CC0）；LinnDrum LM-2，oramics/sampled（公眾領域）；jRhodes3d，Jeffrey Learman（CC BY 4.0，有剪裁和混音）；Fluid R3 GM，Frank Wen（MIT）。倒數語音：Google Speech Commands v0.02（CC BY 4.0，有變聲和混音）。街道聲：gezortenplotz「City」（CC BY）、Luftrum「Waves」（CC BY）、Lisa Redfern「Crickets」（公眾領域），有剪裁和混音。曲子和程式都是為這個遊戲寫的。字型：RocknRoll One、Noto Sans TC、DSEG（SIL OFL 1.1），Yellowtail（Apache 2.0）。3D 畫面：three.js（MIT）。<br><a href="music/LICENSE.txt" target="_blank" rel="noopener">聲音授權全文</a>　<a href="font/LICENSE.txt" target="_blank" rel="noopener">字型授權全文</a>　<a href="lib/three-LICENSE.txt" target="_blank" rel="noopener">three.js 授權</a></p></details>
+<div id="msg">暖車中</div>
+<script>
+function lib(u,next){var s=document.createElement('script');s.src=u;s.onload=start;s.onerror=next;document.head.appendChild(s)}
+function fail(t){var m=document.getElementById('msg');m.className='';m.textContent=t}
+lib('lib/three.min.js',function(){lib('https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js',function(){lib('https://unpkg.com/three@0.160.0/build/three.min.js',function(){fail('畫面元件下載失敗，請重新整理再試一次。')})})});
+function start(){
+  var L=['gfx','world','car','story','fx','chart','sfx','audio','play','hud','main','start'],i=0;
+  (function n(){if(i>=L.length)return;var s=document.createElement('script');s.src='js/'+L[i++]+'.js';s.onload=n;s.onerror=function(){fail('有檔案沒下載完，請重新整理再試一次。')};document.body.appendChild(s)})();
+}
+</script>
+</body>
+</html>

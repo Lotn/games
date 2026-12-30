@@ -1,7 +1,7 @@
 第三方授權
 ==========
 
-這份檔案只列出網站裡用到的別人的作品。五款遊戲本身的程式、圖像、音樂和文字沒有另外授權，權利屬於作者。
+這份檔案只列出網站裡用到的別人的作品。六款遊戲本身的程式、圖像、音樂和文字沒有另外授權，權利屬於作者。
 
 
 守夜：狼群來襲 wolf-night/
@@ -94,6 +94,26 @@
   https://openfontlicense.org
 
 沒有使用外部程式庫。
+
+
+深夜兜風 midnight-drive/
+------------------------
+
+錄音（經剪裁、變調與混音，旋律與編曲為本遊戲原創）
+  CC BY 4.0：jRhodes3d（Jeffrey Learman）、Google Speech Commands v0.02（Pete Warden）、Freesound 48412（Luftrum）
+  CC BY 3.0：Freesound 44796（gezortenplotz）
+  MIT：Fluid (R3) General MIDI SoundFont，Copyright (c) 2000-2002, 2008 Frank Wen，Copyright (c) 2008 Toby Smithe
+  CC0 1.0 或公眾領域：Karoryfer Samples、Stargate DAW Sample Pack、FreePats、LinnDrum LM-2、Lisa Redfern
+  每一項的連結和授權全文在 midnight-drive/music/LICENSE.txt。
+
+字型（只留下遊戲用到的字）
+  SIL Open Font License 1.1：RocknRoll One、Noto Sans TC、DSEG7 Classic
+  Apache License 2.0：Yellowtail
+  版權和授權全文在 midnight-drive/font/LICENSE.txt。
+
+程式庫（MIT License）
+  three.js 0.160.0，Copyright © 2010-2023 three.js authors
+  授權全文在 midnight-drive/lib/three-LICENSE.txt。
 
 
 ========================================================================

@@ -1,0 +1,82 @@
+深夜兜風 — 聲音來源與授權
+
+曲子：〈末班海風〉〈慢慢開〉〈二十三點的霓虹〉為這個遊戲原創，沒有取樣任何既有歌曲。
+
+倒數語音（1、2、3、GO）：
+- Google Speech Commands Dataset v0.02, Pete Warden（https://arxiv.org/abs/1804.03209）CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），經剪裁、變聲與混音
+
+街道聲（取自 Blanket 專案整理的錄音，經剪裁與混音）：
+- City by gezortenplotz（https://freesound.org/people/gezortenplotz/sounds/44796/）CC BY 3.0（https://creativecommons.org/licenses/by/3.0/）
+- Waves by Luftrum（https://freesound.org/people/Luftrum/sounds/48412/）CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）
+- Crickets Chirping At Night by Lisa Redfern（https://soundbible.com/2083-Crickets-Chirping-At-Night.html）Public Domain
+
+樂器單音錄音：
+- Weresax alto saxophone by Karoryfer Samples（github.com/sfzinstruments/karoryfer.weresax）CC0 1.0
+- FreePats FM Synthesized Piano #1（github.com/freepats/fm-piano1）CC0 1.0
+- FreePats Synth Brass #1（github.com/freepats/synth-brass-1）CC0 1.0
+- LinnDrum LM-2 samples（github.com/oramics/sampled, DM/LM-2）標示 Public Domain
+- jRhodes3d by Jeffrey Learman（https://github.com/sfzinstruments/jlearman.jRhodes3d）CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），經剪裁、變調與混音
+- Fluid R3 GM by Frank Wen（Ubuntu 套件 fluid-soundfont-gm 3.1-5.3）MIT：
+
+Copyright (c) 2000-2002, 2008 Frank Wen
+Copyright (c) 2008 Toby Smithe
+
+ Permission is hereby granted, free of charge, to any person
+ obtaining a copy of this software and associated documentation
+ files (the "Software"), to deal in the Software without
+ restriction, including without limitation the rights to use,
+ copy, modify, merge, publish, distribute, sublicense, and/or sell
+ copies of the Software, and to permit persons to whom the
+ Software is furnished to do so, subject to the following
+ conditions:
+
+ The above copyright notice and this permission notice shall be
+ included in all copies or substantial portions of the Software.
+
+ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+ EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES
+ OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+ NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT
+ HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+ WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+ FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR
+ OTHER DEALINGS IN THE SOFTWARE.
+
+==== 〈鏡球下〉〈一路綠燈〉〈紅線區〉〈雨刷三段〉〈訊號滿格〉（lv_d、lv_e、lv_f、lv_g、lv_h）====
+預備拍 lv_?_pre.mp3 由程式直接算出，沒有用錄音。
+
+曲子：〈鏡球下〉〈訊號滿格〉〈一路綠燈〉〈雨刷三段〉〈紅線區〉為這個遊戲原創，沒有取樣任何既有歌曲。
+合成器、電子鼓、低音吼聲、雨刷聲和所有轉場音效由程式直接算出。
+
+樂器單音錄音（只取聲音檔，經剪裁、變調與混音，沒有執行來源裡的程式）：
+- Black And Blue Basses、Black And Green Guitars by Karoryfer Samples（github.com/sfzinstruments/karoryfer.black-and-blue-basses、karoryfer.black-and-green-guitars）CC0 1.0
+- Stargate DAW Sample Pack（github.com/stargatedaw/stargate-sample-pack；用到 karoryfer 的鈸、小鼓、大鼓、腳踏鈸和 Fugue State Audio 的響棒）CC0 1.0
+- FreePats FM Synthesized Piano #1（github.com/freepats/fm-piano1）CC0 1.0
+- FreePats Synth Brass #1（github.com/freepats/synth-brass-1）CC0 1.0
+- LinnDrum LM-2 samples（github.com/oramics/sampled, DM/LM-2）標示 Public Domain
+- jRhodes3d by Jeffrey Learman（https://github.com/sfzinstruments/jlearman.jRhodes3d）CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），經剪裁、變調與混音
+- Fluid R3 GM by Frank Wen（Ubuntu 套件 fluid-soundfont-gm 3.1-5.3）MIT：
+
+Copyright (c) 2000-2002, 2008 Frank Wen
+Copyright (c) 2008 Toby Smithe
+
+ Permission is hereby granted, free of charge, to any person
+ obtaining a copy of this software and associated documentation
+ files (the "Software"), to deal in the Software without
+ restriction, including without limitation the rights to use,
+ copy, modify, merge, publish, distribute, sublicense, and/or sell
+ copies of the Software, and to permit persons to whom the
+ Software is furnished to do so, subject to the following
+ conditions:
+
+ The above copyright notice and this permission notice shall be
+ included in all copies or substantial portions of the Software.
+
+ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+ EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES
+ OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+ NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT
+ HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+ WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+ FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR
+ OTHER DEALINGS IN THE SOFTWARE.
